@@ -35,7 +35,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/atharv-rajpoot/ASCII-Artwork.git
-cd ascii-art-collection
+cd ASCII-Artwork
 ```
 
 Install the dependencies:
