@@ -1,41 +1,40 @@
 # ASCII Art Collection
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pygame--CE-Graphics-00A86B?style=for-the-badge&logo=pygame&logoColor=white" />
-  <img src="https://img.shields.io/badge/Format-ASCII%20Art-555555?style=for-the-badge" />
-</p>
 
-A collection of Python-based ASCII artwork projects. This repository organizes individual artwork scripts in one place, with NumPy and Pygame-CE listed as dependencies.
 
-## Contents
+\
 
-| Artwork | File |
-|---|---|
-| Betta Fish | `betta_fish.py` |
-| Capybara | `capybara.py` |
-| Duo Owl | `duo_owl.py` |
-| Eiffel Tower | `eiffel_tower.py` |
-| Heart | `heart.py` |
-| Poolrooms | `poolrooms.py` |
-| Rose Bouquet | `rose_bouquet.py` |
-| Snow Globe | `snow_globe.py` |
-| Universe | `universe.py` |
+
+A collection of animated ASCII art projects created using Python, NumPy, and Pygame-CE. Explore creative visual animations rendered entirely through text characters.
+
+## Projects
+
+| File              | Artwork        |
+| ----------------- | -------------- |
+| `betta_fish.py`   | Betta Fish     |
+| `capybara.py`     | Capybara       |
+| `duo_owl.py`      | Duo Owl        |
+| `eiffel_tower.py` | Eiffel Tower   |
+| `heart.py`        | Animated Heart |
+| `poolrooms.py`    | Poolrooms      |
+| `rose_bouquet.py` | Rose Bouquet   |
+| `snow_globe.py`   | Snow Globe     |
+| `universe.py`     | Universe       |
 
 ## Tech Stack
 
-- **Python**: Primary programming language.
-- **NumPy**: Numerical computing.
-- **Pygame-CE**: Graphics and rendering.
+- **Python**: Core programming language
+- **NumPy**: Numerical operations and array processing
+- **Pygame-CE**: Graphics rendering and animation
+- **ASCII Characters**: Visual representation
 
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/atharv-rajpoot/ASCII-Artwork.git
-cd ASCII-Artwork
+git clone https://github.com/YOUR_USERNAME/ascii-art-collection.git
+cd ascii-art-collection
 ```
 
 Install the dependencies:
@@ -44,9 +43,15 @@ Install the dependencies:
 pip install -r requirements.txt
 ```
 
+Alternatively:
+
+```bash
+pip install numpy pygame-ce
+```
+
 ## Running the Projects
 
-Run an individual Python script:
+Run any artwork using Python:
 
 ```bash
 python betta_fish.py
@@ -56,29 +61,23 @@ Replace `betta_fish.py` with the filename of the artwork you want to run.
 
 ## Controls
 
-The artwork scripts document the following controls:
-
-| Key | Action |
-|---|---|
-| `SPACE` | Pause / Resume |
-| `R` | Restart |
-| `S` | Take Screenshot |
-| `ESC` | Quit |
+| Key     | Action            |
+| ------- | ----------------- |
+| `Space` | Pause / Resume    |
+| `R`     | Restart animation |
+| `S`     | Take screenshot   |
+| `Esc`   | Exit              |
 
 ## Requirements
 
 - Python 3.x
-- NumPy >= 1.24
-- Pygame-CE >= 2.5
+- NumPy 1.24+
+- Pygame-CE 2.5+
 
-## Credits & License
+## License and Usage
 
-Original artwork credit: **[@dwcminh.ascii](https://github.com/)**
-
-Please refer to the original source headers and applicable license terms before using, modifying, distributing, or commercially exploiting any artwork.
+Refer to the original `LICENSE.txt` and copyright notices included in the source files. The artwork is designated for personal, non-commercial use only. Preserve all original notices and comply with the stated restrictions.
 
 ---
 
-<p align="center">
-  Made with Python and ASCII characters.
-</p>
+\<p align="center">   Made with Python and ASCII art. \</p>
