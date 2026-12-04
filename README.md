@@ -78,7 +78,9 @@ Replace `betta_fish.py` with the filename of the artwork you want to run.
 
 ## License and Usage
 
-Refer to the original `LICENSE.txt` and copyright notices included in the source files. The artwork is designated for personal, non-commercial use only. Preserve all original notices and comply with the stated restrictions.
+All artworks remain the intellectual property of their respective original creator(s). The original copyright and attribution notices are included in the source files and must be preserved.
+
+The artwork is intended for personal, non-commercial use only. Commercial use, AI training, and AI-based modification or reworking are not permitted under the stated terms.
 
 ---
 
