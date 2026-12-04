@@ -1,9 +1,11 @@
 # ASCII Art Collection
 
-
-
-\
-
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pygame--CE-Graphics-00A86B?style=for-the-badge&logo=pygame&logoColor=white" />
+  <img src="https://img.shields.io/badge/Format-ASCII%20Art-555555?style=for-the-badge" />
+</p>
 
 A collection of animated ASCII art projects created using Python, NumPy, and Pygame-CE. Explore creative visual animations rendered entirely through text characters.
 
@@ -33,8 +35,8 @@ A collection of animated ASCII art projects created using Python, NumPy, and Pyg
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ascii-art-collection.git
-cd ascii-art-collection
+git clone https://github.com/atharv-rajpoot/ASCII-Artwork.git
+cd ASCII-Artwork
 ```
 
 Install the dependencies:
