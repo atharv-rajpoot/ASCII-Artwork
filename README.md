@@ -84,4 +84,4 @@ The artwork is intended for personal, non-commercial use only. Commercial use, A
 
 ---
 
-\<p align="center">   Made with Python and ASCII art. \</p>
+<p align="center">   Made with Python and ASCII art. \</p>
